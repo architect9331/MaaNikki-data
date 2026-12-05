@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.6",
-  "tag": "v0.1.6",
-  "published_at": "2026-11-27T18:45:28+08:00",
+  "version": "0.1.7",
+  "tag": "v0.1.7",
+  "published_at": "2026-12-05T18:11:07+08:00",
   "repository": "architect9331/MaaNikki-data",
   "stats": {
     "wardrobe_version": "2026-11-27",
@@ -23,10 +23,10 @@
   },
   "bundles": {
     "catalog": {
-      "tag": "v0.1.6",
-      "asset": "MaaNikki-data-v0.1.6-catalog.zip",
-      "size": 1396796,
-      "sha256": "607fd969ba67d2ac156f6eac2b2eb34127114faebc51f15742a2c1f65afffad5",
+      "tag": "v0.1.7",
+      "asset": "MaaNikki-data-v0.1.7-catalog.zip",
+      "size": 1396887,
+      "sha256": "0c63886d1085910aa2e3c4696cd49af49262aa0f4d4f1947b085e000de091367",
       "files": {
         "resource/data/blessing_catalog.json": {
           "size": 12693,
@@ -54,7 +54,7 @@
         },
         "resource/data/wardrobe_scoring.json": {
           "size": 3015045,
-          "sha256": "d7b83b1ebc6e9de23e77c1d000bc29775959cbff2b0d382c43df5317379560d3"
+          "sha256": "1803601385a38f7afc681155007609964892053bcf7fcf92bd91eb513ad9c8c2"
         },
         "resource/data/xinghai_rotation.json": {
           "size": 3998,
