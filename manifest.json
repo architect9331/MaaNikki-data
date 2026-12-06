@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "0.1.8",
-  "tag": "v0.1.8",
-  "published_at": "2026-12-06T15:43:59+08:00",
+  "version": "0.1.9",
+  "tag": "v0.1.9",
+  "published_at": "2026-12-06T15:46:31+08:00",
   "repository": "architect9331/MaaNikki-data",
   "stats": {
     "wardrobe_version": "2026-11-27",
-    "blessing_version": "2026-11-27",
+    "blessing_version": "2026-12-06",
     "resonance_updated_at": "2026-11-27",
     "clothes_groups": 4579,
     "game_items": 9743,
@@ -23,14 +23,14 @@
   },
   "bundles": {
     "catalog": {
-      "tag": "v0.1.8",
-      "asset": "MaaNikki-data-v0.1.8-catalog.zip",
-      "size": 1397539,
-      "sha256": "b54ea6b7700845cf4a5b89c0dd0d40a704ad6fb729eded746411b5800fc9598c",
+      "tag": "v0.1.9",
+      "asset": "MaaNikki-data-v0.1.9-catalog.zip",
+      "size": 1397535,
+      "sha256": "1eb112876796b10b5a7d13a7d801d01a8e3d1efee9b6662b305817448cbf5bc2",
       "files": {
         "resource/data/blessing_catalog.json": {
-          "size": 12693,
-          "sha256": "33b64c72bb7f5a5154846cd2b0a54e146622a6a3c2aae2e143eb767e85415bd0"
+          "size": 12687,
+          "sha256": "661c45c86e85cae93034b9d65a0e32ebf18bd024db79388dbdc33a622ce0ac99"
         },
         "resource/data/crafting_catalog.json": {
           "size": 252831,
