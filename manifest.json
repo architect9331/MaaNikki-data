@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.9",
-  "tag": "v0.1.9",
-  "published_at": "2026-12-06T15:46:31+08:00",
+  "version": "0.1.10",
+  "tag": "v0.1.10",
+  "published_at": "2026-12-15T21:03:43+08:00",
   "repository": "architect9331/MaaNikki-data",
   "stats": {
     "wardrobe_version": "2026-11-27",
@@ -23,10 +23,10 @@
   },
   "bundles": {
     "catalog": {
-      "tag": "v0.1.9",
-      "asset": "MaaNikki-data-v0.1.9-catalog.zip",
-      "size": 1397535,
-      "sha256": "1eb112876796b10b5a7d13a7d801d01a8e3d1efee9b6662b305817448cbf5bc2",
+      "tag": "v0.1.10",
+      "asset": "MaaNikki-data-v0.1.10-catalog.zip",
+      "size": 1532169,
+      "sha256": "09f7366fbbea6ef422816018a292ee946f08e6bd8993989c80f92e0367457dec",
       "files": {
         "resource/data/blessing_catalog.json": {
           "size": 12687,
@@ -101,8 +101,8 @@
           "sha256": "8bdf7f71f9d2249e71d5621fbbf3a605fdbdee7948b55a939d0d5667b4e9932d"
         },
         "resource/navigation/materials_catalog_v1.json": {
-          "size": 1271942,
-          "sha256": "f2a909188ad3c1bcd21a68397d0aa5b5b288a8cbca0cc5286cf461e2c1f53ea0"
+          "size": 1709807,
+          "sha256": "d13e902ecb137ee66a68458068d6015d91d5c24480d9eda45bb163e527b79153"
         }
       }
     },
