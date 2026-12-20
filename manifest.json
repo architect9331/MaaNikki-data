@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "version": "0.1.10",
-  "tag": "v0.1.10",
-  "published_at": "2026-12-15T21:03:43+08:00",
+  "version": "0.1.11",
+  "tag": "v0.1.11",
+  "published_at": "2026-12-20T13:02:33+08:00",
   "repository": "architect9331/MaaNikki-data",
   "stats": {
-    "wardrobe_version": "2026-11-27",
+    "wardrobe_version": "2026-12-16",
     "blessing_version": "2026-12-06",
-    "resonance_updated_at": "2026-11-27",
-    "clothes_groups": 4579,
-    "game_items": 9743,
-    "suits": 357,
-    "suit_variants": 535,
-    "pinnacle_matches": 256,
-    "resonance_banners": 84,
-    "resonance_outfits": 359,
-    "resonance_items": 9675,
+    "resonance_updated_at": "2026-12-16",
+    "clothes_groups": 4603,
+    "game_items": 9807,
+    "suits": 359,
+    "suit_variants": 539,
+    "pinnacle_matches": 264,
+    "resonance_banners": 86,
+    "resonance_outfits": 361,
+    "resonance_items": 9739,
     "blessing_sets": 43,
     "crafting_sketches": 1005,
-    "item_sources": 4352,
-    "suit_thumbs": 892
+    "item_sources": 4377,
+    "suit_thumbs": 898
   },
   "bundles": {
     "catalog": {
-      "tag": "v0.1.10",
-      "asset": "MaaNikki-data-v0.1.10-catalog.zip",
-      "size": 1532169,
-      "sha256": "09f7366fbbea6ef422816018a292ee946f08e6bd8993989c80f92e0367457dec",
+      "tag": "v0.1.11",
+      "asset": "MaaNikki-data-v0.1.11-catalog.zip",
+      "size": 1536715,
+      "sha256": "2957b30062ddaabe21f91397fda588c980a8981450b31aa6b13aa7af37acd485",
       "files": {
         "resource/data/blessing_catalog.json": {
           "size": 12687,
@@ -41,20 +41,20 @@
           "sha256": "0c4ea6ecf2f254965b108b220a01e046d1f1c1c1709cda6054971b6503823e66"
         },
         "resource/data/item_sources.json": {
-          "size": 192113,
-          "sha256": "519dd58ecd696f7a5b18ff48129fe6541810afda38e97600120db3f53ba7d481"
+          "size": 193194,
+          "sha256": "3de6798bb225d1f4e4a5d2f5e1ed5addea6d3258778553e2e3231035b3b4c2af"
         },
         "resource/data/redeem_codes.json": {
           "size": 537,
           "sha256": "501eaf2d500f03f18a7cd35ddf0bd16cb92ed5a9bf65f4ade95f8e168488adab"
         },
         "resource/data/resonance_catalog.json": {
-          "size": 983192,
-          "sha256": "06afec2f04490925d0b3286d572cafaabfe982fc89ce4110cedca661d74b7de5"
+          "size": 989917,
+          "sha256": "92e66743aa92b9d52d71b7d20f7bcb4d48826c4a7bbe45e400f66b953aa6fa1b"
         },
         "resource/data/wardrobe_scoring.json": {
-          "size": 3015045,
-          "sha256": "1803601385a38f7afc681155007609964892053bcf7fcf92bd91eb513ad9c8c2"
+          "size": 3038191,
+          "sha256": "9674d26490ed24c6dc420e9b41c012479767caacf87baf28c217c857d3d625c0"
         },
         "resource/data/xinghai_rotation.json": {
           "size": 3998,
@@ -135,11 +135,11 @@
       }
     },
     "suit_thumbs": {
-      "tag": "v0.1.4",
-      "asset": "MaaNikki-data-v0.1.4-suit-thumbs.zip",
-      "size": 16760406,
-      "sha256": "03f80e4a60684752a971947e394722fdaa49b18f216120f47ad47585b07df710",
-      "count": 892,
+      "tag": "v0.1.11",
+      "asset": "MaaNikki-data-v0.1.11-suit-thumbs.zip",
+      "size": 16894486,
+      "sha256": "6f753d1725e1ae1a7caf206400190b7d00ddcd5f24e08633822c2a366a18dbe0",
+      "count": 898,
       "files": {}
     }
   }
