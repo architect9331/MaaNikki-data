@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.11",
-  "tag": "v0.1.11",
-  "published_at": "2026-12-20T13:02:33+08:00",
+  "version": "0.1.12",
+  "tag": "v0.1.12",
+  "published_at": "2026-12-25T16:45:25+08:00",
   "repository": "architect9331/MaaNikki-data",
   "stats": {
     "wardrobe_version": "2026-12-16",
@@ -23,10 +23,10 @@
   },
   "bundles": {
     "catalog": {
-      "tag": "v0.1.11",
-      "asset": "MaaNikki-data-v0.1.11-catalog.zip",
-      "size": 1536715,
-      "sha256": "2957b30062ddaabe21f91397fda588c980a8981450b31aa6b13aa7af37acd485",
+      "tag": "v0.1.12",
+      "asset": "MaaNikki-data-v0.1.12-catalog.zip",
+      "size": 1536791,
+      "sha256": "25708a75f6264cecd80a92c600d4ef1090f1f2e42b13a23197a17235878d94b6",
       "files": {
         "resource/data/blessing_catalog.json": {
           "size": 12687,
@@ -45,8 +45,8 @@
           "sha256": "3de6798bb225d1f4e4a5d2f5e1ed5addea6d3258778553e2e3231035b3b4c2af"
         },
         "resource/data/redeem_codes.json": {
-          "size": 537,
-          "sha256": "501eaf2d500f03f18a7cd35ddf0bd16cb92ed5a9bf65f4ade95f8e168488adab"
+          "size": 838,
+          "sha256": "7abcecf6fc6bc2f330dc957c0c59a59f7c7453c2957126fca86557db5f5783cc"
         },
         "resource/data/resonance_catalog.json": {
           "size": 989917,
